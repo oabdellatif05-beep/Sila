@@ -4,115 +4,269 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-k="tt0">Sila · Every answer, traced.</title>
-<meta name="description" content="Sila is a project expert for contractors and subcontractors, on any kind of project. It reads every drawing, submittal, RFI and email across all your systems, and shows where each answer came from.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Sila is the project expert for contractors. It reads every drawing, RFI, instruction, submittal and letter across your systems, links them into one record, and shows the source behind every answer.">
 <meta property="og:title" content="Sila · Every answer, traced.">
-<meta property="og:description" content="The project expert that has read every file. For contractors and subcontractors, in English and Arabic.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Readex+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+<meta property="og:description" content="The project expert for contractors. It reads every drawing, RFI, instruction and letter across your systems and shows the source behind every answer.">
+<meta name="theme-color" content="#ECEFEC">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<script>try{if(localStorage.getItem('sila-lang')==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl'}}catch(e){}</script>
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><path d="M38 82 L44 76 M76 44 L82 38"/><rect x="8" y="84" width="28" height="28" rx="5"/><rect x="46" y="46" width="28" height="28" rx="5"/></g><rect x="84" y="8" width="28" height="28" rx="5" fill="var(--top)" stroke="var(--top)" stroke-width="8"/></symbol>
-<symbol id="glyph" viewBox="0 0 40 16"><line x1="0" y1="8" x2="28" y2="8" stroke="currentColor" stroke-width="3"/><rect x="26" y="1" width="14" height="14" rx="3" fill="currentColor"/></symbol></svg>
-
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Sila home"><svg class="mark" width="36" height="36"><use href="#mark"/></svg><b>sila</b><span class="ar">صلة</span></a>
-    <nav class="links" id="links" aria-label="Main">
-      <a href="product.html" data-k="n1">How it works</a>
-      <a href="demo.html" data-k="n2">Try it</a>
-      <a href="who.html" data-k="n3">Who uses it</a>
-      <a href="trust.html" data-k="n4">Trust</a>
-      <a href="pilot.html" data-k="n5">Pilot</a>
-      <a href="about.html" data-k="n6">About</a>
-    </nav>
-    <span class="sp"></span>
+<body class="home">
+<a class="skip" href="#main"><span data-k="skip">Skip to content</span></a>
+<div class="loader" aria-hidden="true"><div class="ld-in"><svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"><path d="M38 82 L44 76 M76 44 L82 38"/><rect x="8" y="84" width="28" height="28" rx="5"/><rect x="46" y="46" width="28" height="28" rx="5"/></g><rect class="mark-top" x="84" y="8" width="28" height="28" rx="5" stroke-width="9"/></svg><p class="mono"><span data-ld="n">0000</span> <span data-k="ld1">records read</span></p><div class="ld-bar"><i></i></div></div></div>
+<div class="frame" aria-hidden="true"><div class="zones zones--top"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div><div class="zones zones--bottom"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div><div class="zones zones--left"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class="zones zones--right"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div></div>
+<header class="head">
+  <a class="brand" href="index.html" aria-label="Sila home"><svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"><path d="M38 82 L44 76 M76 44 L82 38"/><rect x="8" y="84" width="28" height="28" rx="5"/><rect x="46" y="46" width="28" height="28" rx="5"/></g><rect class="mark-top" x="84" y="8" width="28" height="28" rx="5" stroke-width="9"/></svg><b>sila</b><span class="brand-ar">صلة</span></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="product.html"><span data-k="n1">Platform</span></a><a href="who.html"><span data-k="n3">Roles</span></a><a href="demo.html"><span data-k="n2">Try it</span></a><a href="trust.html"><span data-k="n4">Trust</span></a><a href="pilot.html"><span data-k="n5">Pilot</span></a><a href="about.html"><span data-k="n6">About</span></a></nav>
+  <div class="head-right">
     <button class="lang" id="lang" type="button" aria-label="Switch language"><span id="langlabel">عربي</span></button>
-    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" data-k="menu">Menu</button>
-    <a class="btn btn-primary" href="pilot.html" data-k="cta">Book a demo</a>
+    <a class="btn btn-s" href="pilot.html"><span data-k="cta">Book a pilot</span></a>
+    <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="nav"><span data-k="menu">Menu</span></button>
   </div>
 </header>
-
-<main id="top">
-<section class="hero bg-white">
-  <div class="wrap">
-    <div>
-      <p class="kicker" data-k="kick">Every answer, traced.</p>
-      <h1 data-k="h1">Your project already has the answer. <i>Sila finds it, with proof.</i></h1>
-      <p class="lead" data-k="hp">Sila is a project expert for contractors and subcontractors, on any kind of project. It reads every drawing, submittal, RFI, email and spreadsheet across all the places your project lives, answers your team’s questions, and shows where each answer came from.</p>
-      <div class="ctas"><a class="btn btn-primary" href="demo.html" data-k="c1">Try it on sample projects</a><a class="btn btn-secondary" href="pilot.html" data-k="cta">Book a demo</a></div>
+<div class="tblock" aria-hidden="true">
+  <div><span class="k mono"><span data-k="tbk1">Ref</span></span><span class="tb-no" data-tb="no">SL-000</span></div>
+  <div class="tb-t"><span class="k mono"><span data-k="tbk2">Title</span></span><span class="v mono" data-tb="title" data-en="Cover" data-ar="الغلاف">Cover</span></div>
+  <div class="tb-s"><span class="k mono"><span data-k="tbk3">Status</span></span><span class="pill p-in"><span data-k="tbv3">Current</span></span></div>
+</div>
+<main id="main">
+<section class="hero" id="hero" data-sheet="SL-000" data-title="Cover" data-title-ar="الغلاف">
+  <canvas class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-fallback" aria-hidden="true"></div>
+  <div class="callouts" aria-hidden="true"></div>
+  <div class="hero-ui wrap">
+    <div class="hero-meta mono">
+      <span data-k="hm1">Sila · project expert for contractors · English · العربية</span>
+      <span data-k="hm2">Sample project · illustrative records</span>
     </div>
-    <div class="peek" aria-live="polite">
-      <p class="who" id="pk-who"></p>
-      <p class="bubble" id="pk-q"></p>
-      <p class="ans" id="pk-a"></p>
-      <p class="src" id="pk-s"></p>
-      <div class="dots" id="pk-dots"></div>
+    <div class="hero-copy">
+      <h1 class="hero-title" aria-label="read. link. trace.">
+        <span class="w" data-g="0"><span data-k="hw1">read.</span></span>
+        <span class="w" data-g="1"><span data-k="hw2">link.</span></span>
+        <span class="w" data-g="2"><span data-k="hw3">trace.</span></span>
+      </h1>
+      <p class="hero-sub" data-k="hsub">Sila is the project expert for contractors. It reads every drawing, RFI, instruction, submittal and letter across Unifier, Aconex, your servers, email and P6, links them into one record, and shows the source behind every answer.</p>
+      <div class="ctas"><a class="btn" href="demo.html"><span data-k="hc1">See it answer</span></a><a class="link" href="pilot.html"><span data-k="hc2">Book a pilot</span> <span class="arr">→</span></a></div>
+    </div>
+    <ol class="stages mono" aria-hidden="true">
+      <li><i>01</i><b><span data-k="st1">Read every source</span></b></li>
+      <li><i>02</i><b><span data-k="st2">Link every record</span></b></li>
+      <li><i>03</i><b><span data-k="st3">Trace every answer</span></b></li>
+    </ol>
+    <span class="cue mono"><span data-k="cue">Scroll</span></span>
+  </div>
+</section>
+<section class="sec spine" id="graph" data-sheet="SL-010" data-title="One graph" data-title-ar="سجل واحد">
+  <div class="wrap">
+    <div class="kicker rv"><span class="sheetno">01</span><span class="mono" data-k="k1">The approval records</span></div>
+    <div class="split">
+      <h2 class="t-l rv" data-k="h1g">one graph, <em>not five products.</em></h2>
+      <div class="rv">
+        <p class="body" data-k="p1g">The IFC is the baseline. RFIs, engineering instructions and confirmed verbal instructions change it. Shop drawings and submittals implement it, and come back with a return code. Every question your team asks daily needs all of them at once. Any one alone is a search box.</p>
+        <p class="note" data-k="p1g2">Platforms now summarise their own records. Sila links the records across them.</p>
+      </div>
+    </div>
+    <div class="spine-ui rv">
+      <div class="qchips" role="tablist" aria-label="Daily questions">
+        <button type="button" class="chip is-on" data-q="governs" role="tab" aria-selected="true"><span data-k="sq1">What governs?</span></button>
+        <button type="button" class="chip" data-q="proceed" role="tab" aria-selected="false"><span data-k="sq2">Can we proceed?</span></button>
+        <button type="button" class="chip" data-q="changed" role="tab" aria-selected="false"><span data-k="sq3">What changed?</span></button>
+      </div>
+      <div class="spine-stage"><svg class="spine-svg" viewBox="0 0 1000 470" role="img" aria-labelledby="spine-cap">
+  <g class="sp-links">
+    <path data-link="rfi" d="M260 92 C 360 92, 380 235, 400 235"/>
+    <path data-link="ei" d="M260 235 L 400 235"/>
+    <path data-link="cvi" d="M260 378 C 360 378, 380 235, 400 235"/>
+    <path data-link="sd" d="M600 235 C 620 235, 640 140, 740 140"/>
+    <path data-link="ms" d="M600 235 C 620 235, 640 330, 740 330"/>
+  </g>
+  <g class="sp-heads mono">
+    <text x="30" y="30" data-k="sph1">Change it</text>
+    <text x="400" y="150" data-k="sph2">The baseline</text>
+    <text x="740" y="80" data-k="sph3">Implement it · return code</text>
+  </g>
+  <g class="sp-node n-change" data-node="rfi" transform="translate(30 60)"><rect width="230" height="64" rx="2"/><rect class="sp-tab" width="6" height="64"/><text x="20" y="27" class="sp-t" data-k="spn1">RFIs</text><text x="20" y="47" class="sp-s" data-k="spn1s">answers that change it</text></g>
+  <g class="sp-node n-change" data-node="ei" transform="translate(30 203)"><rect width="230" height="64" rx="2"/><rect class="sp-tab" width="6" height="64"/><text x="20" y="27" class="sp-t" data-k="spn2">Engineering instructions</text><text x="20" y="47" class="sp-s" data-k="spn2s">scope added or omitted</text></g>
+  <g class="sp-node n-change" data-node="cvi" transform="translate(30 346)"><rect width="230" height="64" rx="2"/><rect class="sp-tab" width="6" height="64"/><text x="20" y="27" class="sp-t" data-k="spn3">Verbal instructions</text><text x="20" y="47" class="sp-s" data-k="spn3s">confirmed in writing</text></g>
+  <g class="sp-node n-base" data-node="ifc" transform="translate(400 170)"><rect width="200" height="64" rx="2"/><rect class="sp-tab" width="6" height="64"/><text x="20" y="27" class="sp-t" data-k="spn4">IFC drawings</text><text x="20" y="47" class="sp-s" data-k="spn4s">current revision</text></g>
+  <g class="sp-node n-impl" data-node="sd" transform="translate(740 108)"><rect width="230" height="64" rx="2"/><rect class="sp-tab" width="6" height="64"/><text x="20" y="27" class="sp-t" data-k="spn5">Shop drawings</text><text x="20" y="47" class="sp-s" data-k="spn5s">code A · B · C</text></g>
+  <g class="sp-node n-impl" data-node="ms" transform="translate(740 298)"><rect width="230" height="64" rx="2"/><rect class="sp-tab" width="6" height="64"/><text x="20" y="27" class="sp-t" data-k="spn6">Material submittals</text><text x="20" y="47" class="sp-s" data-k="spn6s">approved product</text></g>
+</svg></div>
+      <p class="spine-cap mono" id="spine-cap" aria-live="polite">
+        <span data-cap="governs"><span data-k="qc1">The latest IFC and shop drawing revision, its return code, and every RFI or instruction dated after it.</span></span>
+        <span data-cap="proceed" hidden><span data-k="qc2">Approved shop drawing, approved material and method, and any open NCR at that location.</span></span>
+        <span data-cap="changed" hidden><span data-k="qc3">Two IFC revisions compared, and the instructions and RFI answers between them.</span></span>
+      </p>
     </div>
   </div>
 </section>
-
-<section class="bg-mist" id="does">
+<section class="sec bg-2" id="audiences" data-sheet="SL-020" data-title="Two audiences" data-title-ar="جمهوران">
   <div class="wrap">
-    <div class="label"><svg width="40" height="16"><use href="#glyph"/></svg><span data-k="l9">What it does</span></div>
-    <div class="head"><h2 data-k="h2i">Verify and watch first. <i>Then ask and build.</i></h2>
-      <p class="lead" data-k="h2ip">Sila checks before work starts and keeps watching while it runs. Your team can also ask it anything, and have it build the tracker.</p></div>
-    <div class="grid g4">
-      <div class="card"><h3 data-k="fv">Verify</h3><p data-k="fvp">Is everything in place before you pour, fabricate or install? Do related drawings agree?</p><a class="run" href="demo.html#pour" data-k="ex">See an example →</a></div>
-      <div class="card"><h3 data-k="fw">Watch</h3><p data-k="fwp">Flags what nobody asked about: reviews that stall, copies that drift, causes that repeat.</p><a class="run" href="demo.html#watch" data-k="ex">See an example →</a></div>
-      <div class="card"><h3 data-k="fa">Ask</h3><p data-k="fap">Answers in English or Arabic, with the document, revision and page behind each answer.</p><a class="run" href="demo.html#rev" data-k="ex">See an example →</a></div>
-      <div class="card"><h3 data-k="fb">Build</h3><p data-k="fbp">Trackers, registers and chronologies from scattered records, as Excel, every cell traced.</p><a class="run" href="demo.html#subs" data-k="ex">See an example →</a></div>
+    <div class="kicker rv"><span class="sheetno">02</span><span class="mono" data-k="k2">Who it serves</span></div>
+    <h2 class="t-l rv" data-k="h2a">used daily by the office. <em>paid for by the director.</em></h2>
+    <div class="aud">
+      <article class="aud-col rv">
+        <header><span class="mono acc" data-k="a1k">Daily users</span><h3 class="t-m" data-k="a1h">Technical office, site, document control, QA/QC</h3></header>
+        <ul class="aud-list">
+          <li><span data-k="a1i1"><b>What governs.</b> The latest revision, its return code, and every RFI or instruction issued after it.</span><span class="src mono" dir="ltr">SD · IFC · RFI · EI</span></li>
+          <li><span data-k="a1i2"><b>Already answered?</b> Before an RFI goes out, Sila checks the IFC notes, earlier RFIs and instructions.</span><span class="src mono" dir="ltr">RFI · IFC notes</span></li>
+          <li><span data-k="a1i3"><b>Comments carried forward.</b> Which consultant comments the next revision appears to address. You confirm.</span><span class="src mono" dir="ltr">Code B · C returns</span></li>
+          <li><span data-k="a1i4"><b>Drafts in your house style.</b> RFIs, verbal-instruction confirmations and transmittal covers, with references.</span><span class="src mono" dir="ltr">Draft · review · send</span></li>
+        </ul>
+      </article>
+      <article class="aud-col aud-col--buy rv">
+        <header><span class="mono acc" data-k="a2k">Decision makers</span><h3 class="t-m" data-k="a2h">Project director, project manager, QS and contracts</h3></header>
+        <ul class="aud-list">
+          <li><span data-k="a2i1"><b>Variation candidates.</b> Instructions and RFI answers that add, omit or change scope against the IFC.</span><span class="src mono" dir="ltr">EI · RFI · IFC</span></li>
+          <li><span data-k="a2i2"><b>Notice clocks.</b> The contract’s notice period, counted from the event, with a draft notice for a person to approve.</span><span class="src mono" dir="ltr">Contract · letters</span></li>
+          <li><span data-k="a2i3"><b>What blocks the next three weeks.</b> Activities whose drawings, submittals or method statements are not approved.</span><span class="src mono" dir="ltr">P6 · approvals</span></li>
+          <li><span data-k="a2i4"><b>Evidence packs.</b> A dated chronology with every record behind a time claim, a variation or a back-charge.</span><span class="src mono" dir="ltr">Chronology · xlsx</span></li>
+        </ul>
+      </article>
     </div>
-    <p class="more"><a class="run" href="product.html" data-k="hiw">How it works →</a></p>
+    <p class="note rv" data-k="audn">The office has to trust the answers before the QS will trust the clocks. So every pilot starts with the approval records, then adds the commercial layer.</p>
+    <a class="link rv" href="who.html"><span data-k="audl">A morning brief for every role</span> <span class="arr">→</span></a>
   </div>
 </section>
-
-<section class="bg-white" id="cost">
-  <div class="wrap">
-    <div class="label"><svg width="40" height="16"><use href="#glyph"/></svg><span data-k="l4">Why it matters</span></div>
-    <div class="head"><h2 data-k="h2d">The answer exists. <i>Finding it is the job.</i></h2></div>
-    <div class="cost">
-      <div>
-        <div class="vchain">
-          <div class="step"><span class="node"></span><div><h3 data-k="s1">A question on site</h3><p data-k="s1p">“Is this the latest approved layout?”</p></div></div>
-          <div class="step"><span class="node"></span><div><h3 data-k="s2">Search the DMS</h3><p data-k="s2p">Found, if you know the number.</p></div></div>
-          <div class="step"><span class="node"></span><div><h3 data-k="s3">Check the shared server</h3><p data-k="s3p">Three copies, two dates.</p></div></div>
-          <div class="step"><span class="node"></span><div><h3 data-k="s4">Dig through email, then call whoever issued it</h3><p data-k="s4p">“Revised detail attached.” Their copy, their revision.</p></div></div>
-          <div class="step"><span class="node"></span><div><h3 data-k="s5">An answer</h3><p data-k="s5p">Hours later. Probably current.</p></div></div>
+<section class="clock" id="clock" data-sheet="SL-030" data-title="Notice clock" data-title-ar="مهلة الإشعار" data-dark>
+  <div class="clock-pin">
+    <div class="wrap clock-grid">
+      <div class="clock-copy">
+        <div class="kicker rv"><span class="sheetno">03</span><span class="mono" data-k="k3">The commercial layer</span></div>
+        <h2 class="t-l" data-k="h3c">miss the notice. <em>lose the claim.</em></h2>
+        <p class="body" data-k="p3c">Under FIDIC 2017, a party that does not give notice of a claim within 28 days of becoming aware of the event is not entitled to it. Sila reads instructions, RFI answers and letters as they arrive, flags what may be a claim event, and starts the clock. A person decides.</p>
+        <p class="srcline mono" data-k="s3c">Source: FIDIC 2017 Sub-Clause 20.2.1, explained by the ICC (2020). Many GCC contracts amend these periods: Sila reads your particular conditions. Scenario illustrative.</p>
+      </div>
+      <div class="clock-viz">
+        <div class="clock-day"><span class="sheetno" data-day>00</span><span class="mono" data-k="dlab">days since EI-0217 arrived</span></div>
+        <div class="rail" aria-hidden="true"><div class="rail-ticks"></div><i class="rail-fill"></i></div>
+        <div class="lanes">
+          <div class="lane lane--sila">
+            <span class="mono lane-k" data-k="ln1">With Sila</span>
+            <ol>
+              <li data-at="0"><span data-k="e1">Day 0 · instruction read, scope added: variation candidate</span></li>
+              <li data-at="1"><span data-k="e2">Day 1 · draft notice of claim to the QS</span></li>
+              <li data-at="3"><span data-k="e3">Day 3 · approved and sent by the QS</span><span class="pill p-in"><span data-k="e3p">Notice sent</span></span></li>
+            </ol>
+          </div>
+          <div class="lane lane--without">
+            <span class="mono lane-k" data-k="ln2">Without</span>
+            <ol>
+              <li data-at="0"><span data-k="e4">Day 0 · instruction filed in the DMS</span></li>
+              <li data-at="28"><span data-k="e5">Day 28 · the notice period ends</span><span class="pill p-missing"><span data-k="e5p">Time-barred</span></span></li>
+            </ol>
+          </div>
         </div>
-        <div class="bar"><svg class="mark" width="48" height="48"><use href="#mark"/></svg><p data-k="bar1"><b>Your senior engineers become the search engine.</b> When they leave a project, the map leaves with them.</p></div>
-      </div>
-      <div class="calc">
-        <h3 data-k="k1">What searching costs your project</h3>
-        <label for="staff"><span data-k="k2">Engineers and office staff</span><b id="staffv" dir="ltr">40</b></label>
-        <input type="range" id="staff" min="5" max="300" step="5" value="40">
-        <div class="out"><p class="big" id="hw" dir="ltr">220</p><p data-k="k3">hours a week spent looking for project information</p></div>
-        <div class="out"><p class="big" id="hy" dir="ltr" style="font-size:36px">11,000</p><p data-k="k4">hours a year, over 50 working weeks</p></div>
-        <p class="note" data-k="k5">Estimate: 5.5 hours per person per week, from FMI and PlanGrid’s 2018 survey of about 600 construction professionals, mostly outside the GCC. The same study ties 52% of rework to poor project data and miscommunication. A pilot measures your real number.</p>
       </div>
     </div>
   </div>
 </section>
-
-<section class="bg-vellum next">
+<section class="sec" id="money" data-sheet="SL-040" data-title="The money case" data-title-ar="الحجة المالية">
   <div class="wrap">
-    <div class="head"><h2 data-k="h2h">Start with <i>one project.</i></h2>
-      <p class="lead" data-k="h2hp">Eight weeks, read-only, measured against your own team. Then roll out, extend or stop.</p></div>
-    <div class="ctas"><a class="btn btn-primary" href="pilot.html" data-k="cta2">See how the pilot works</a><a class="btn btn-secondary" href="demo.html" data-k="c1">Try it on sample projects</a></div>
+    <div class="kicker rv"><span class="sheetno">04</span><span class="mono" data-k="k4">The money case</span></div>
+    <div class="split">
+      <h2 class="t-l rv" data-k="h4m">hours saved is the second line. <em>money caught is the first.</em></h2>
+      <p class="body rv" data-k="p4m">A notice sent in time, a variation raised, a back-charge with its evidence. One recovered claim can pay for years of licence. The pilot measures both lines on your own project.</p>
+    </div>
+    <div class="qtys">
+      <div class="qty rv">
+  <span class="n" dir="ltr"><b data-count="5.5" data-dec="1">0</b><span class="u" data-k="mu1">h</span></span>
+  <p class="l" data-k="mq1">a week per person spent looking for project data</p>
+  <p class="src mono" data-k="mq1s">FMI and PlanGrid survey, 2018</p>
+</div>
+      <div class="qty rv">
+  <span class="n" dir="ltr"><b data-count="9.7" data-dec="1">0</b><span class="u" data-k="mu2"> days</span></span>
+  <p class="l" data-k="mq2">median time for an RFI to be answered</p>
+  <p class="src mono" data-k="mq2s">Navigant Construction Forum, 2013 · 1,362 projects</p>
+</div>
+      <div class="qty rv">
+  <span class="n" dir="ltr">US$<b data-count="1080" data-dec="0">0</b><span class="u" data-k="mu3"></span></span>
+  <p class="l" data-k="mq3">average cost to review and answer one RFI</p>
+  <p class="src mono" data-k="mq3s">Navigant Construction Forum, 2013</p>
+</div>
+      <div class="qty rv">
+  <span class="n" dir="ltr">US$<b data-count="86" data-dec="0">0</b><span class="u" data-k="mu4">m</span></span>
+  <p class="l" data-k="mq4">average value of a Middle East construction dispute in 2020</p>
+  <p class="src mono" data-k="mq4s">Arcadis Global Construction Disputes Report, 2021</p>
+</div>
+    </div>
+  </div>
+</section>
+<section class="sec bg-2" id="sources" data-sheet="SL-050" data-title="Sources" data-title-ar="المصادر">
+  <div class="wrap">
+    <div class="kicker rv"><span class="sheetno">05</span><span class="mono" data-k="k5">Where it reads</span></div>
+    <div class="split">
+      <h2 class="t-l rv" data-k="h5s">keep every system you run. <em>sila reads across them.</em></h2>
+      <div class="rv">
+        <p class="body" data-k="p5s">Sila is not a DMS and does not replace one. It reads the records where they already are, read-only, including the servers, inboxes and subcontractor packages your platforms never see.</p>
+        <p class="note" data-k="p5n">Connectors are confirmed per pilot.</p>
+      </div>
+    </div>
+  </div>
+  <div class="ticker" dir="ltr" aria-label="Sources Sila reads"><div class="ticker-track"><span>Oracle Primavera Unifier</span><i>·</i><span>Aconex</span><i>·</i><span>Procore</span><i>·</i><span>Primavera P6</span><i>·</i><span>Shared servers</span><i>·</i><span>SharePoint · OneDrive</span><i>·</i><span>Outlook · Exchange</span><i>·</i><span>Scanned approvals</span><i>·</i><span>CAD title blocks</span><i>·</i><span>Excel registers</span><i>·</i><span>Subcontractor packages</span><i>·</i><span>Oracle Primavera Unifier</span><i>·</i><span>Aconex</span><i>·</i><span>Procore</span><i>·</i><span>Primavera P6</span><i>·</i><span>Shared servers</span><i>·</i><span>SharePoint · OneDrive</span><i>·</i><span>Outlook · Exchange</span><i>·</i><span>Scanned approvals</span><i>·</i><span>CAD title blocks</span><i>·</i><span>Excel registers</span><i>·</i><span>Subcontractor packages</span><i>·</i></div></div>
+</section>
+<section class="sec" id="ask" data-sheet="SL-060" data-title="Ask it" data-title-ar="اسألها">
+  <div class="wrap">
+    <div class="kicker rv"><span class="sheetno">06</span><span class="mono" data-k="k6">Try a question</span></div>
+    <div class="split">
+      <h2 class="t-l rv" data-k="h6t">ask it something. <em>check the source.</em></h2>
+      <p class="body rv" data-k="p6t">Three questions from sample projects. The answers are scripted to show how Sila responds: every line carries its record.</p>
+    </div>
+    <div class="console console--mini rv" id="teaser">
+      <div class="console-bar mono"><span class="dots"><i></i><i></i><i></i></span><span data-k="cb1">sila · sample project</span><a class="acc" href="demo.html"><span data-k="cb2">Open the full demo</span> ↗</a></div>
+      <div class="console-body"><div class="tq" id="tq"></div><div class="panel" id="panel" aria-live="polite"></div></div>
+    </div>
+  </div>
+</section>
+<section class="sec bg-2" id="trust" data-sheet="SL-070" data-title="Trust" data-title-ar="الثقة">
+  <div class="wrap">
+    <div class="kicker rv"><span class="sheetno">07</span><span class="mono" data-k="k7">Trust</span></div>
+    <h2 class="t-l rv" data-k="h7t">built to be <em>checked.</em></h2>
+    <div class="specs">
+      <div class="rv"><span class="mono acc">01</span><h3 class="t-m" data-k="t1">Read-only</h3><p class="soft" data-k="t1p">It never edits, moves or deletes a file.</p></div>
+      <div class="rv"><span class="mono acc">02</span><h3 class="t-m" data-k="t2">Permissions follow the source</h3><p class="soft" data-k="t2p">People only see what they could already open.</p></div>
+      <div class="rv"><span class="mono acc">03</span><h3 class="t-m" data-k="t3">A person approves every draft</h3><p class="soft" data-k="t3p">Sila never sends a notice, letter or RFI.</p></div>
+      <div class="rv"><span class="mono acc">04</span><h3 class="t-m" data-k="t4">Candidates, not verdicts</h3><p class="soft" data-k="t4p">It never claims a list is complete, and says where it looked.</p></div>
+    </div>
+    <a class="link rv" href="trust.html"><span data-k="t7l">How Sila earns trust</span> <span class="arr">→</span></a>
+  </div>
+</section>
+<section class="nextband bg-paper" data-sheet="SL-800" data-title="Start" data-title-ar="البداية">
+  <div class="wrap nextband-grid">
+    <div>
+      <div class="kicker rv"><span class="sheetno">→</span><span class="mono" data-k="nbk">Pilot</span></div>
+      <h2 class="t-l rv" data-k="nbh">start with <em>one project.</em></h2>
+    </div>
+    <div class="rv">
+      <p class="body" data-k="nbp">Eight weeks, read-only, on one live project. Measured first in money caught, then in hours saved. Then roll out, extend or stop.</p>
+      <div class="ctas"><a class="btn" href="pilot.html"><span data-k="nbb1">Book a pilot</span></a><a class="link" href="demo.html"><span data-k="nbb2">Try it first</span> <span class="arr">→</span></a></div>
+    </div>
   </div>
 </section>
 </main>
-
-<footer><div class="wrap">
-  <p class="tl" data-k="ft">Every answer, <i>traced.</i></p>
-  <nav class="flinks" aria-label="Footer"><a href="product.html" data-k="n1">How it works</a><a href="demo.html" data-k="n2">Try it</a><a href="who.html" data-k="n3">Who uses it</a><a href="trust.html" data-k="n4">Trust</a><a href="pilot.html" data-k="n5">Pilot</a><a href="about.html" data-k="n6">About</a></nav>
-  <span data-k="foot">sila · صلة · Demo page. Connectors, hosting and pilot terms to be confirmed.</span>
-</div></footer>
-
-<script src="js/demo-data.js"></script>
+<footer class="foot" data-sheet="SL-900" data-title="Footer" data-title-ar="التذييل">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand brand--foot" href="index.html" aria-label="Sila home"><svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"><path d="M38 82 L44 76 M76 44 L82 38"/><rect x="8" y="84" width="28" height="28" rx="5"/><rect x="46" y="46" width="28" height="28" rx="5"/></g><rect class="mark-top" x="84" y="8" width="28" height="28" rx="5" stroke-width="9"/></svg><b>sila</b><span class="brand-ar">صلة</span></a>
+      <p class="foot-tag" data-k="ft">Every answer, <em>traced.</em></p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer"><a href="product.html"><span data-k="n1">Platform</span></a><a href="who.html"><span data-k="n3">Roles</span></a><a href="demo.html"><span data-k="n2">Try it</span></a><a href="trust.html"><span data-k="n4">Trust</span></a><a href="pilot.html"><span data-k="n5">Pilot</span></a><a href="about.html"><span data-k="n6">About</span></a></nav>
+    <div class="foot-meta">
+      <p class="soft" data-k="foot">Sila is in development. Connectors, hosting region and pilot terms are confirmed per project. Demo answers are scripted and illustrative.</p>
+      <p class="mono dim-text" dir="ltr">sila · <bdi>صلة</bdi> · © <span data-year>2026</span></p>
+    </div>
+  </div>
+</footer>
+<script src="vendor/gsap-3.12.5/gsap.min.js"></script>
+<script src="vendor/gsap-3.12.5/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis-1.1.13/lenis.min.js"></script>
 <script src="js/i18n-ar.js"></script>
-<script src="js/site.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/console.js"></script>
+<script src="js/home.js"></script>
+<script type="module" src="js/hero.js"></script>
 </body>
 </html>

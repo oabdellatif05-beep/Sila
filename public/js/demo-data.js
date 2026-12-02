@@ -2,6 +2,34 @@
 // Every text field is an [English, Arabic] pair. Projects, locations, dates and document numbers are illustrative.
 // Each scenario carries proj: the sample project type it belongs to. Keep the mix (tower, hospital, villa community, fit-out, roads).
 const DEMO = [
+ {id:'notice', fn:'watch', proj:['Residential tower','برج سكني'], role:['QS or contracts manager','مهندس الكميات أو مدير العقود'], q:['Does EI-0217 give us a claim, and how long do we have?','هل تمنحنا التعليمات EI-0217 حق مطالبة، وكم بقي لنا من الوقت؟'],
+  a:['Possibly. It adds work the IFC does not show. Day 9 of 28 to give notice.','ربما. فهي تضيف عملًا لا تُظهره مخططات التنفيذ. اليوم 9 من 28 لإرسال الإشعار.'],
+  rows:[['pending',['The instruction adds a 300 mm upstand at the Level 14 roof edge','التعليمات تضيف حاجزًا بارتفاع 300 مم عند حافة سطح الطابق 14'],'EI-0217 · received 3 Mar', ['Candidate','مرشّح']],
+        ['in',['The IFC roof edge detail shows no upstand','تفصيل حافة السطح في مخططات التنفيذ لا يُظهر حاجزًا'],'IFC A-L14-510 rev 4 · detail 3'],
+        ['missing',['No notice of claim has been sent','لم يُرسل إشعار مطالبة بعد'],'Outgoing letters · Unifier', ['Day 9 of 28','اليوم 9 من 28']],
+        ['in',['A notice of claim is drafted for your review','مسودة إشعار المطالبة جاهزة لمراجعتك'],'Draft · NOC-014', ['Draft','مسودة']]],
+  trace:[[['Read the instruction when it arrived','قراءة التعليمات فور وصولها'],['Scanned copy, read with OCR','نسخة ممسوحة، قُرئت آليًا']],
+         [['Compared it with the current IFC','مقارنتها بمخططات التنفيذ السارية'],['The upstand is new scope','الحاجز نطاق عمل جديد']],
+         [['Checked the letters for a notice','البحث في المراسلات عن إشعار'],['None sent, none drafted','لم يُرسل ولم يُصغ أي إشعار']],
+         [['Started the clock from the contract','بدء العدّ وفق العقد'],['28 days, Sub-Clause 20.2.1, as set in the particular conditions','28 يومًا، البند الفرعي 20.2.1، كما في الشروط الخاصة']],
+         [['Answer','الجواب'],['A candidate for your QS to decide, with a draft notice','حالة مرشّحة يقرّرها مهندس الكميات، مع مسودة إشعار']]]},
+ {id:'answered', fn:'ask', proj:['Hospital','مستشفى'], role:['Technical office engineer','مهندس المكتب الفني'], q:['Before we send it: has the Level 2 sprinkler clearance question already been answered?','قبل أن نرسله: هل أُجيب سابقًا عن سؤال خلوص الرشاشات في الطابق 2؟'],
+  a:['Yes. RFI-0377 answered it in May. No new RFI is needed.','نعم. أجاب عنه الاستفسار RFI-0377 في مايو. لا حاجة لاستفسار جديد.'],
+  rows:[['in',['Answered: keep 450 mm clear below sprinkler deflectors','أُجيب: يُترك خلوص 450 مم أسفل موزّعات الرشاشات'],'RFI-0377 · answered 12 May · p.2', ['Answered','مُجاب']],
+        ['in',['The answer is already on the latest shop drawing','الجواب موجود في أحدث مخطط تنفيذي'],'SD-L2-FF-009 rev B · note 7'],
+        ['super',['An older draft RFI on the same point was never sent','مسودة استفسار أقدم حول النقطة نفسها لم تُرسل'],'Email · 9 May', ['Not sent','لم يُرسل']]],
+  trace:[[['Searched the IFC notes, earlier RFIs and instructions','البحث في ملاحظات مخططات التنفيذ والاستفسارات والتعليمات السابقة'],['Unifier, shared server and email','Unifier والخادم المشترك والبريد']],
+         [['Found an answered RFI on the same point','إيجاد استفسار مُجاب على النقطة نفسها'],['RFI-0377, answered 12 May','RFI-0377، أُجيب في 12 مايو']],
+         [['Checked it reached the drawings','التحقق من وصوله إلى المخططات'],['Shown on SD-L2-FF-009 rev B','ظاهر في SD-L2-FF-009 المراجعة B']],
+         [['Answer','الجواب'],['Already answered: no new RFI','مُجاب سابقًا: لا استفسار جديد']]]},
+ {id:'carry', fn:'verify', proj:['Residential tower','برج سكني'], role:['Technical office engineer','مهندس المكتب الفني'], q:['Does rev D of the facade shop drawing address the consultant’s comments on rev C?','هل تعالج المراجعة D لمخطط الواجهة التنفيذي ملاحظات الاستشاري على المراجعة C؟'],
+  a:['Four of five comments appear addressed. One is not. You confirm.','أربع من خمس ملاحظات تبدو معالجة. واحدة لا. والقرار لك.'],
+  rows:[['in',['Comment 1: bracket spacing reduced to 600 mm','الملاحظة 1: تقليل تباعد الكوابيل إلى 600 مم'],'SD-FC-021 rev D · sheet 3'],
+        ['in',['Comments 2 to 4: sealant, fixing and drainage notes added','الملاحظات 2 إلى 4: أُضيفت ملاحظات المانع والتثبيت والتصريف'],'SD-FC-021 rev D · general notes'],
+        ['missing',['Comment 5: fire stopping at the slab edge is not shown','الملاحظة 5: الحاجز الناري عند حافة البلاطة غير ظاهر'],'Consultant return · rev C · code B', ['Open','مفتوحة']]],
+  trace:[[['Read the consultant’s return on rev C','قراءة ردّ الاستشاري على المراجعة C'],['Code B, five comments','الرمز B، خمس ملاحظات']],
+         [['Read rev D: notes, revision table and sheets','قراءة المراجعة D: الملاحظات وجدول المراجعات واللوحات'],['Matched each comment to a change','مطابقة كل ملاحظة بتعديل']],
+         [['Answer','الجواب'],['One comment still open, for you to confirm','ملاحظة واحدة ما زالت مفتوحة، والتأكيد لك']]]},
  {id:'pour', fn:'verify', proj:['Residential tower','برج سكني'], role:['Site engineer','مهندس الموقع'], q:['Are we ready to pour the Level 14 slab tomorrow?','هل نحن جاهزون لصب بلاطة الطابق 14 غدًا؟'],
   a:['Not yet. Three of four requirements are in place.','ليس بعد. ثلاثة من أربعة متطلبات جاهزة.'],
   rows:[['in',['Structural shop drawing approved','المخطط التنفيذي الإنشائي معتمد'],'DMS · SD-L14-STR rev C · code A'],
@@ -101,15 +129,47 @@ const DEMO = [
          ['super',['Filing','حفظ'],['Pool waterproofing scope is filed under landscaping','نطاق عزل المسبح محفوظ ضمن أعمال التنسيق'],'Villa community · DMS · LS package'],
          ['in',['Pattern','نمط'],['Sleeve-level NCRs have appeared at 9 locations','تقارير منسوب الفتحات ظهرت في 9 مواقع'],'Tower · NCR log']]}
 ];
-const ROLES = [
- [['Site engineer','مهندس الموقع'],['“Can we pour tomorrow?”','«هل نصبّ غدًا؟»'],'pour'],
- [['Document controller','مراقب الوثائق'],['“Where are the screed drawings?”','«أين مخططات السكريد؟»'],'screed'],
- [['QA/QC engineer','مهندس الجودة'],['“Which NCRs keep coming back?”','«أي التقارير تتكرر؟»'],'ncr'],
- [['Project manager','مدير المشروع'],['“What does this change touch?”','«ما الذي يمسّه هذا التغيير؟»'],'ceiling'],
- [['MEP coordinator','منسق الكهروميكانيك'],['“Do these two drawing sets agree?”','«هل تتطابق المجموعتان؟»'],'check'],
- [['QS, contracts and claims','الكميات والعقود والمطالبات'],['“What is the evidence for this delay?”','«ما دليل هذا التأخير؟»'],'chrono'],
- [['Subcontractor','مقاول الباطن'],['“Which of our submittals are still waiting, and with whom?”','«أي اعتماداتنا ما زالت تنتظر، ولدى من؟»'],'subs'],
- [['Management','الإدارة'],['“What should I know that nobody told me?”','«ما الذي يجب أن أعرفه ولم يخبرني به أحد؟»'],'watch']
+// Home page: the three questions in the "ask it" teaser.
+const TEASER = ['notice','sleeve','pour'];
+
+// Roles page: an illustrative morning brief per role. Each item: [status, text, source, pill label?]. q links to a demo scenario.
+const BRIEFS = [
+ {id:'toe', g:'daily', role:['Technical office engineer','مهندس المكتب الفني'], q:'carry', items:[
+   ['missing',['One consultant comment on the facade shop drawing is still open','ملاحظة واحدة للاستشاري على مخطط الواجهة ما زالت مفتوحة'],'SD-FC-021 rev D',['Open','مفتوحة']],
+   ['pending',['Three RFIs have waited more than 10 days','ثلاثة استفسارات تنتظر منذ أكثر من 10 أيام'],'RFI-0441, 0446, 0452',['Ageing','متقادم']],
+   ['super',['EI-0219 overrides four shop drawings: resubmission list ready','التعليمات EI-0219 تلغي أربعة مخططات تنفيذية: قائمة إعادة التقديم جاهزة'],'EI-0219 · SD log'],
+   ['in',['A draft RFI was already answered by RFI-0377','مسودة استفسار أُجيب عنها سابقًا في RFI-0377'],'RFI-0377 · p.2',['Answered','مُجاب']]]},
+ {id:'se', g:'daily', role:['Site engineer','مهندس الموقع'], q:'pour', items:[
+   ['missing',['Level 14 pour tomorrow: the sleeve layout is not approved','صب الطابق 14 غدًا: مخطط الفتحات غير معتمد'],'MEP · rev B · code C'],
+   ['super',['The site folder holds rev B of UT-XR-014; rev D is current','مجلد الموقع يحوي المراجعة B من UT-XR-014؛ والسارية D'],'Shared server · /Site'],
+   ['pending',['Yesterday’s verbal instruction is drafted as a CVI for your check','التعليمات الشفهية أمس صيغت كتأكيد تعليمات شفهية لمراجعتك'],'Daily report · 14 Mar',['Draft','مسودة']]]},
+ {id:'dc', g:'daily', role:['Document controller','مراقب الوثائق'], q:'rev', items:[
+   ['missing',['Six records in Unifier are missing from the shared server','ستة سجلات في Unifier غير موجودة على الخادم المشترك'],'Register check'],
+   ['pending',['Two revisions are out of order in the shop drawing log','مراجعتان بترتيب خاطئ في سجل المخططات التنفيذية'],'SD log · rows 212, 377'],
+   ['super',['Site asked for a superseded revision this morning','طلب الموقع مراجعة ملغاة صباح اليوم'],'Email · 07:42']]},
+ {id:'qc', g:'daily', role:['QA/QC engineer','مهندس الجودة'], q:'ncr', items:[
+   ['missing',['The same NCR cause appears at nine locations: sleeve levels','سبب عدم المطابقة نفسه يظهر في تسعة مواقع: مناسيب الفتحات'],'NCR log',['Repeating','متكرر']],
+   ['pending',['Two inspection requests were raised before shop drawing approval','طلبا فحص رُفعا قبل اعتماد المخطط التنفيذي'],'IR-1190, IR-1194'],
+   ['in',['The failed cube test is linked to its pour and material request','نتيجة المكعب الفاشلة مرتبطة بالصبة وطلب المواد'],'TR-0088 · MIR-0231']]},
+ {id:'mep', g:'daily', role:['MEP coordinator','منسق الأعمال الكهروميكانيكية'], q:'ceiling', items:[
+   ['pending',['The Level 3 combined services drawing is 14 days overdue','مخطط الخدمات المجمّع للطابق 3 متأخر 14 يومًا'],'DMS register',['Overdue','متأخر']],
+   ['in',['The corridor ceiling change touches five packages','تغيير سقف الممر يمس خمس حزم'],'RCP L3 · rev C']]},
+ {id:'sub', g:'daily', role:['Subcontractor','مقاول الباطن'], q:'subs', items:[
+   ['pending',['Four of our submittals have waited more than 14 days','أربعة من اعتماداتنا تنتظر منذ أكثر من 14 يومًا'],'Transmittal log',['Waiting','بانتظار']],
+   ['in',['Each one is shown with who holds it now','كل واحد منها مع الجهة التي لديها الآن'],'Last transmittal per item']]},
+ {id:'pd', g:'decide', role:['Project director','مدير المشاريع'], q:'notice', items:[
+   ['pending',['Two new variation candidates: EI-0217 and the answer to RFI-0398','حالتا تغيير مرشّحتان: EI-0217 وجواب RFI-0398'],'EI-0217 · RFI-0398',['Candidate','مرشّح']],
+   ['missing',['One notice clock is at day 21 of 28','مهلة إشعار واحدة عند اليوم 21 من 28'],'Notice register',['Day 21 of 28','اليوم 21 من 28']],
+   ['in',['Fourteen submittals were held past the review period: evidence for time','أربعة عشر اعتمادًا تجاوزت مدة المراجعة: دليل لطلب تمديد'],'Review clock · this month']]},
+ {id:'pm', g:'decide', role:['Project manager','مدير المشروع'], q:'watch', items:[
+   ['missing',['Three activities in the next three weeks are blocked by unapproved drawings','ثلاثة أنشطة في الأسابيع الثلاثة القادمة معطّلة بمخططات غير معتمدة'],'P6 look-ahead',['Blocked','معطّل']],
+   ['pending',['Open RFIs, oldest first: the longest has waited 23 days','الاستفسارات المفتوحة، الأقدم أولًا: أطولها ينتظر منذ 23 يومًا'],'RFI register']]},
+ {id:'qs', g:'decide', role:['QS or contracts manager','مهندس الكميات أو مدير العقود'], q:'notice', items:[
+   ['pending',['A notice of claim for EI-0217 is drafted and awaits your approval','مسودة إشعار مطالبة عن EI-0217 بانتظار موافقتك'],'Draft · NOC-014',['Draft','مسودة']],
+   ['in',['Back-charge pack: NCR-0218 with the transmittal proving which revision the subcontractor received','ملف خصم: NCR-0218 مع الإرسالية التي تثبت المراجعة التي استلمها مقاول الباطن'],'NCR-0218 · T-0388'],
+   ['in',['This month’s approved inspection requests, grouped for valuation','طلبات الفحص المعتمدة هذا الشهر، مجمّعة للتقييم'],'IR log · March']]},
+ {id:'claims', g:'decide', role:['Claims consultant','استشاري المطالبات'], q:'chrono', items:[
+   ['in',['Chronology of the Level 14 sleeve change: seven records, every one dated','التسلسل الزمني لتغيير فتحة الطابق 14: سبعة سجلات، كلها مؤرخة'],'Chronology · xlsx'],
+   ['pending',['One letter referenced in the chronology is not in Unifier','رسالة مذكورة في التسلسل غير موجودة في Unifier'],'Email · 22 Feb']]},
 ];
-const ALSO = [['Also for planners, surveyors and technical office teams, and for claims consultants who need the full history behind an event.','وأيضًا للمخطِّطين والمسّاحين وفرق المكتب الفني، ولاستشاريي المطالبات الذين يحتاجون التاريخ الكامل للحدث.']];
-const HERO = ['pour','screed','rev'];
+
